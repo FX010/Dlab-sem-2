@@ -17,12 +17,12 @@
 
 <p align="center">
   <img src="docs/img/app-repartidor.png" alt="App del repartidor con pedido en curso" width="32%">
-  <img src="docs/img/oficina-mapa.jpg" alt="Oficina: mapa de calor por comuna y leads" width="32%">
+  <img src="docs/img/oficina-mapa.png" alt="Oficina: mapa de calor por comuna y leads" width="32%">
   <img src="docs/img/gemelo-digital.png" alt="Gemelo digital: escenarios y parámetros" width="32%">
 </p>
 <p align="center"><sub><b>App del repartidor</b> · <b>Oficina (mapa y leads)</b> · <b>Gemelo digital</b></sub></p>
 
-Proyecto del **dLab UDD 2026 · Desafío 18 «Repartidores como Hunters»**, para Rappi Chile.
+Proyecto (presentado también como **Rappi Pulse**) del **dLab UDD 2026 · Desafío 18 «Repartidores como Hunters»**, para Rappi Chile.
 **Versión actual: v23** (como la v22, pero la tarjeta de lead muestra la dirección y el modo demostración del repartidor usa el mapa real de Santiago, con la posición simulada en Ñuñoa; sin conexión vuelve al mapa esquemático). Antes: v22, v21 (`docs/Interfaz_equilibrada_v21.md`), v20 y v19.
 
 ## Qué incluye
@@ -31,7 +31,7 @@ Proyecto del **dLab UDD 2026 · Desafío 18 «Repartidores como Hunters»**, par
 |---|---|---|
 | **App repartidor** | Repartidor | Pedido en curso, tiempo de valle, carta de invitación al **Modo Hunter**, formulario para reportar un local (fachada + carta), cupo de 5 leads activos, código QR personal y seguimiento de cada lead. |
 | **Oficina Rappi** | Equipo comercial | Resumen del día, mapa con zonas calientes y frías, cola de primer contacto con SLA de 48 h, embudo de conversión, importar y exportar. **Escenario virtual** (v16): un Santiago simulado con reloj acelerado para ver la Oficina funcionando, sin mezclarse nunca con los datos reales. |
-| **Gemelo digital** | Equipo del proyecto | Simulación basada en agentes (repartidores, locales, ejecutivos) con escenarios, semilla fija y chequeo automático de invariantes. |
+| **Gemelo digital** | Equipo del proyecto | Simulación basada en agentes (repartidores, locales, ejecutivos) con 17 escenarios (hora punta, ola de duplicados, oficina saturada, feriado o lluvia, entre otros), semilla fija y chequeo automático de invariantes. |
 
 **Reglas de diseño que cuidamos**
 - Con un pedido en curso el Modo Hunter queda **bloqueado**: las entregas siempre van primero.
@@ -70,9 +70,11 @@ Detalle, tablas y supuestos por confirmar en el [informe v16](docs/Informe_Prueb
 ## Estructura
 
 ```
-index.html                 Prototipo publicado (GitHub Pages) · versión actual v16
-Rappi_Hunter_v16.html      Misma versión, con nombre de entrega
-Rappi_Hunter_v23.html      Versión actual (dirección en el lead + mapa real en la demo)
+index.html                 Prototipo publicado (GitHub Pages) · versión actual v23
+Rappi_Hunter_v18.html      Interfaz mínima (versión previa a la v19)
+Rappi_Hunter_v17.html      Ajustes tras el feedback de Rappi
+Rappi_Hunter_v16.html      Entrega con palancas y escenario virtual
+Rappi_Hunter_v23.html      Versión actual, idéntica a index.html (dirección en el lead + mapa real en la demo)
 Rappi_Hunter_v22.html      Interfaz equilibrada, con palabras
 Rappi_Hunter_v21.html      Interfaz equilibrada con íconos sueltos
 Rappi_Hunter_v20.html      Interfaz mínima + objetivos y misiones
